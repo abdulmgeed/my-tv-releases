@@ -1,5 +1,5 @@
 # شاشتي · Shashti TV
 
-Signed builds only (no source, no keys). Latest: **v1.12.1**
+Signed builds only (no source, no keys). Latest: **v1.13.0**
 
-SHA-256: `d7bf1d6b7df59bdb8f715b6f6ca3542d876fc1daa99a1692289b0f53fbc58338`
+SHA-256: `98336d518d664ff6c2cdac8aaa9381b55ecf1a24c853fb9e4c2d5a2792f80a9d`
