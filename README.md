@@ -1,8 +1,8 @@
 # شاشتي للسيارة
 
-Signed build only (no source, no keys). Latest: **1.5**
+Signed build only (no source, no keys). Latest: **1.6**
 
-SHA-256: `6901f3a2ae581e5dbebe8684c05e93b0eee45427a3379f7010ee1ad53d9243c7`
+SHA-256: `d6a62172909744bdc77ef203f4d5b84b42eb6187f25d9fc5035cf23398b6493a`
 
 Uses Bouncy Castle (MIT licence), Noto fonts (SIL OFL 1.1) and Open-Meteo weather data (CC BY 4.0).
 
