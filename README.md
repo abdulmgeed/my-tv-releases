@@ -1,7 +1,9 @@
 # شاشتي للسيارة
 
-Signed build only (no source, no keys). Latest: **1.4**
+Signed build only (no source, no keys). Latest: **1.5**
 
-SHA-256: `b56987c26e7244827b733de423e6f31de0afcf6e3782b932aba9a10297412c5f`
+SHA-256: `6901f3a2ae581e5dbebe8684c05e93b0eee45427a3379f7010ee1ad53d9243c7`
 
 Uses Bouncy Castle (MIT licence), Noto fonts (SIL OFL 1.1) and Open-Meteo weather data (CC BY 4.0).
+
+Quran text: Uthmani text from QUL (Tarteel), unchanged. Recitation and ayah times: mp3quran.net, downloaded by the user.
